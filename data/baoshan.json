@@ -1,0 +1,2451 @@
+{
+    "district":  "宝山区",
+    "generated":  "2026-12-09 14:50",
+    "total":  66,
+    "projects":  [
+                     {
+                         "name":  "四季都会青藤里",
+                         "lng":  121.418432,
+                         "lat":  31.393518,
+                         "address":  "四季都会·青藤里",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  100,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  93,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "富锦路(地铁站)",
+                                                      "distance":  608
+                                                  },
+                                        "bus":  {
+                                                    "name":  "杨北路杨宗支路(公交站)",
+                                                    "distance":  501
+                                                },
+                                        "shop":  {
+                                                     "name":  "百世邻里超市 福利彩票 (杨北路店)",
+                                                     "distance":  181
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "杨行镇社区卫生服务中心杨北卫生服务站",
+                                                         "distance":  788
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海市宝山区和家欣苑幼儿园分园",
+                                                       "distance":  1148
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "中建熙江岳",
+                         "lng":  121.354259,
+                         "lat":  31.354656,
+                         "address":  "中建熙江岳",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  95,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  70,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "刘行(地铁站)",
+                                                      "distance":  837
+                                                  },
+                                        "bus":  {
+                                                    "name":  "联杨路沪联路(公交站)",
+                                                    "distance":  213
+                                                },
+                                        "shop":  {
+                                                     "name":  "罗森便利店(沪联路店)",
+                                                     "distance":  269
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "保利社区卫生服务站",
+                                                         "distance":  1119
+                                                     },
+                                        "school":  {
+                                                       "name":  "保利叶都幼儿园(分园)",
+                                                       "distance":  525
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "天安象屿萃湖臻境",
+                         "lng":  121.3478,
+                         "lat":  31.394778,
+                         "address":  "天安象屿·萃湖臻境",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  52,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  80,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "美兰湖(地铁站)",
+                                                      "distance":  816
+                                                  },
+                                        "bus":  {
+                                                    "name":  "陆翔路美丹路(公交站)",
+                                                    "distance":  274
+                                                },
+                                        "shop":  {
+                                                     "name":  "上海市宝山区湖边超市(U天地店)",
+                                                     "distance":  368
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "罗店镇第三社区卫生服务中心",
+                                                         "distance":  1014
+                                                     },
+                                        "school":  {
+                                                       "name":  "紫精灵艺术学校(中集美兰湖金地广场店)",
+                                                       "distance":  510
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "宝钰澜庭",
+                         "lng":  121.43534,
+                         "lat":  31.388946,
+                         "address":  "宝钰澜庭",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  62,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  71,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "富锦路(地铁站)",
+                                                      "distance":  1079
+                                                  },
+                                        "bus":  {
+                                                    "name":  "月辉路盘古路(公交站)",
+                                                    "distance":  271
+                                                },
+                                        "shop":  {
+                                                     "name":  "易惠购超市",
+                                                     "distance":  69
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "紫辰苑社区卫生服务站",
+                                                         "distance":  1025
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海贝量无人机培训学校",
+                                                       "distance":  330
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "华涵佳苑",
+                         "lng":  121.39735,
+                         "lat":  31.35277,
+                         "address":  "华涵佳苑",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  74,
+                                           "available":  3
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "顾村公园(地铁站)",
+                                                      "distance":  2486
+                                                  },
+                                        "bus":  {
+                                                    "name":  "顾北路宝荻路(公交站)",
+                                                    "distance":  142
+                                                },
+                                        "hospital":  {
+                                                         "name":  "红十字卫生站",
+                                                         "distance":  714
+                                                     },
+                                        "school":  {
+                                                       "name":  "顾村中学",
+                                                       "distance":  249
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "佳运名邸",
+                         "lng":  121.342475,
+                         "lat":  31.423245,
+                         "address":  "佳运名邸(南门)",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  51,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  42,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "美兰湖(地铁站)",
+                                                      "distance":  2479
+                                                  },
+                                        "bus":  {
+                                                    "name":  "罗新路罗溪路(公交站)",
+                                                    "distance":  70
+                                                },
+                                        "shop":  {
+                                                     "name":  "欧特福生活超市(罗溪路店)",
+                                                     "distance":  131
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "市一路社区卫生服务站",
+                                                         "distance":  842
+                                                     },
+                                        "school":  {
+                                                       "name":  "乐舞培训学校(上坤上街购物中心店)",
+                                                       "distance":  480
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "保利和颂",
+                         "lng":  121.354221,
+                         "lat":  31.3571,
+                         "address":  "宝山区沪联路985弄、988弄",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  74,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  94,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "poi",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "刘行(地铁站)",
+                                                      "distance":  777
+                                                  },
+                                        "bus":  {
+                                                    "name":  "沪联路联杨路(公交站)",
+                                                    "distance":  137
+                                                },
+                                        "hospital":  {
+                                                         "name":  "菊泉新城社区卫生服务中心(分中心)",
+                                                         "distance":  992
+                                                     },
+                                        "school":  {
+                                                       "name":  "昂立小学辅导(陆翔校区)",
+                                                       "distance":  729
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "大华朗香公园映",
+                         "lng":  121.379956,
+                         "lat":  31.309238,
+                         "address":  "大华朗香公园映",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  85,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  85,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "丰翔路(地铁站)",
+                                                      "distance":  143
+                                                  },
+                                        "shop":  {
+                                                     "name":  "联华超市(丰翔路55号)",
+                                                     "distance":  77
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海固生堂金悦门诊部",
+                                                         "distance":  763
+                                                     },
+                                        "school":  {
+                                                       "name":  "昂立小学辅导(上大校区)",
+                                                       "distance":  295
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "保利云上浔光",
+                         "lng":  121.340724,
+                         "lat":  31.397871,
+                         "address":  "保利云上浔光",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  93,
+                                           "available":  1
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  106,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "美兰湖(地铁站)",
+                                                      "distance":  979
+                                                  },
+                                        "bus":  {
+                                                    "name":  "罗真路美康路(公交站)",
+                                                    "distance":  192
+                                                },
+                                        "shop":  {
+                                                     "name":  "捷强连锁(美罗家园佳翔苑店)",
+                                                     "distance":  267
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "远景村老龄卫生室",
+                                                         "distance":  732
+                                                     }
+                                    }
+                     },
+                     {
+                         "name":  "建发熙和府",
+                         "lng":  121.347192,
+                         "lat":  31.363992,
+                         "address":  "建发熙和府",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  71,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "潘广路(地铁站)",
+                                                      "distance":  822
+                                                  },
+                                        "bus":  {
+                                                    "name":  "联杨路言观路(公交站)",
+                                                    "distance":  143
+                                                },
+                                        "shop":  {
+                                                     "name":  "金元元超市(新顾城云成苑店)",
+                                                     "distance":  628
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "菊泉新城社区卫生服务中心(分中心)",
+                                                         "distance":  1369
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海市宝山区彩虹幼儿园分园",
+                                                       "distance":  881
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "柏悦江湾",
+                         "lng":  121.511606,
+                         "lat":  31.345208,
+                         "address":  "柏悦江湾",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  108,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  91,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "国帆路(地铁站)",
+                                                      "distance":  647
+                                                  },
+                                        "bus":  {
+                                                    "name":  "军工路陈家宅(公交站)",
+                                                    "distance":  287
+                                                },
+                                        "shop":  {
+                                                     "name":  "嗨家便利(宝山淞南店)",
+                                                     "distance":  538
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海市杨浦区新江湾城社区卫生服务中心湾谷社区卫生服务站",
+                                                         "distance":  1249
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海市宝山区星星幼儿园(新江湾园)",
+                                                       "distance":  115
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "天安象屿西江悦",
+                         "lng":  121.375932,
+                         "lat":  31.40749,
+                         "address":  "天安象屿·西江悦",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  42,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "美兰湖(地铁站)",
+                                                      "distance":  2551
+                                                  },
+                                        "hospital":  {
+                                                         "name":  "长春社区卫生服务站",
+                                                         "distance":  1261
+                                                     },
+                                        "school":  {
+                                                       "name":  "美兰湖幼儿园",
+                                                       "distance":  1335
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "大华公园城市二期",
+                         "lng":  121.42347,
+                         "lat":  31.278949,
+                         "address":  "大华",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  53,
+                                           "available":  5
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "大华三路(地铁站)",
+                                                      "distance":  547
+                                                  },
+                                        "bus":  {
+                                                    "name":  "华灵路新沪路(公交站)",
+                                                    "distance":  118
+                                                },
+                                        "hospital":  {
+                                                         "name":  "上海申江医院",
+                                                         "distance":  170
+                                                     },
+                                        "school":  {
+                                                       "name":  "学而思素养(华灵路校区)",
+                                                       "distance":  210
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "金融街美兰金悦府",
+                         "lng":  121.381186,
+                         "lat":  31.394965,
+                         "address":  "金融街美兰金悦府",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  52,
+                                           "available":  1
+                                       },
+                                       {
+                                           "type":  "三居室",
+                                           "queue":  27,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "罗南新村(地铁站)",
+                                                      "distance":  2354
+                                                  },
+                                        "shop":  {
+                                                     "name":  "金融街便利店",
+                                                     "distance":  25
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "长春社区卫生服务站",
+                                                         "distance":  1279
+                                                     },
+                                        "school":  {
+                                                       "name":  "宝山区小天鹅幼儿园罗迎园",
+                                                       "distance":  1711
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "大华悦庭",
+                         "lng":  121.401088,
+                         "lat":  31.300834,
+                         "address":  "大华悦庭大华臻悦轩",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  51,
+                                           "available":  3
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  37,
+                                           "available":  1
+                                       },
+                                       {
+                                           "type":  "三居室",
+                                           "queue":  90,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "场中路(地铁站)",
+                                                      "distance":  1218
+                                                  },
+                                        "shop":  {
+                                                     "name":  "乾中集市超市",
+                                                     "distance":  86
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海交通大学医学院附属仁济医院宝山分院二期大楼",
+                                                         "distance":  1028
+                                                     },
+                                        "school":  {
+                                                       "name":  "联建幼儿园",
+                                                       "distance":  146
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "玖盛湾名邸C区",
+                         "lng":  121.398289,
+                         "lat":  31.354425,
+                         "address":  "宝山区顾北路285弄",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  38,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  26,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "poi",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "顾村公园(地铁站)",
+                                                      "distance":  2640
+                                                  },
+                                        "bus":  {
+                                                    "name":  "顾北路宝荻路(公交站)",
+                                                    "distance":  68
+                                                },
+                                        "shop":  {
+                                                     "name":  "怡佳乐生鲜超市(罗青湾新苑店)",
+                                                     "distance":  379
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "红十字卫生站",
+                                                         "distance":  729
+                                                     }
+                                    }
+                     },
+                     {
+                         "name":  "中企光华雅境",
+                         "lng":  121.350255,
+                         "lat":  31.355289,
+                         "address":  "中企光华雅境",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  39,
+                                           "available":  2
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "潘广路(地铁站)",
+                                                      "distance":  1123
+                                                  },
+                                        "bus":  {
+                                                    "name":  "联杨路潘广路(公交站)",
+                                                    "distance":  155
+                                                },
+                                        "shop":  {
+                                                     "name":  "罗森便利店(沪联路店)",
+                                                     "distance":  125
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "保利社区卫生服务站",
+                                                         "distance":  1351
+                                                     }
+                                    }
+                     },
+                     {
+                         "name":  "大华公园荟",
+                         "lng":  121.439205,
+                         "lat":  31.382685,
+                         "address":  "大华·公园荟",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  71,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  58,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "友谊西路(地铁站)",
+                                                      "distance":  1080
+                                                  },
+                                        "bus":  {
+                                                    "name":  "镇泰路富杨路(公交站)",
+                                                    "distance":  181
+                                                },
+                                        "shop":  {
+                                                     "name":  "春城综合商店",
+                                                     "distance":  213
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "万科社区卫生服务站(松兰路)",
+                                                         "distance":  518
+                                                     },
+                                        "school":  {
+                                                       "name":  "杨泰三村幼儿园",
+                                                       "distance":  214
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "荣万月城名邸",
+                         "lng":  121.426684,
+                         "lat":  31.395946,
+                         "address":  "宝山区月城路1179弄",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  64,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "poi",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "富锦路(地铁站)",
+                                                      "distance":  453
+                                                  },
+                                        "bus":  {
+                                                    "name":  "杨北路蕰川公路(公交站)",
+                                                    "distance":  330
+                                                },
+                                        "shop":  {
+                                                     "name":  "苏宁便利店(月城路店)",
+                                                     "distance":  296
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "紫辰苑社区卫生服务站",
+                                                         "distance":  933
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海市宝山区和家欣苑幼儿园分园",
+                                                       "distance":  338
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "大华公园城市三期",
+                         "lng":  121.42347,
+                         "lat":  31.278949,
+                         "address":  "大华",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  32,
+                                           "available":  3
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "大华三路(地铁站)",
+                                                      "distance":  547
+                                                  },
+                                        "shop":  {
+                                                     "name":  "上海市宝山区大华食品店(大华一村店)",
+                                                     "distance":  56
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海申江医院",
+                                                         "distance":  170
+                                                     },
+                                        "school":  {
+                                                       "name":  "学而思素养(华灵路校区)",
+                                                       "distance":  210
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "大华朗香花园",
+                         "lng":  121.378662,
+                         "lat":  31.321032,
+                         "address":  "大华·朗香花园",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  47,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "锦秋路(地铁站)",
+                                                      "distance":  309
+                                                  },
+                                        "bus":  {
+                                                    "name":  "祁华路(葑润华庭)(公交站)",
+                                                    "distance":  229
+                                                },
+                                        "shop":  {
+                                                     "name":  "罗森祁真路店",
+                                                     "distance":  80
+                                                 },
+                                        "school":  {
+                                                       "name":  "上海市现代流通学校",
+                                                       "distance":  179
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "大华锦绣悦府",
+                         "lng":  121.37588,
+                         "lat":  31.353963,
+                         "address":  "大华锦绣悦府",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  7,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  12,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "顾村公园(地铁站)",
+                                                      "distance":  1078
+                                                  },
+                                        "bus":  {
+                                                    "name":  "菊太路菊泉街(公交站)",
+                                                    "distance":  65
+                                                },
+                                        "shop":  {
+                                                     "name":  "生鲜超市沃尔玛优鲜(社区店)",
+                                                     "distance":  79
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "顾村镇菊泉新城社区卫生服务中心",
+                                                         "distance":  384
+                                                     },
+                                        "school":  {
+                                                       "name":  "菊泉实验幼儿园",
+                                                       "distance":  102
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "大华朗香公园里",
+                         "lng":  121.405326,
+                         "lat":  31.31953,
+                         "address":  "大华·朗香公园里",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  77,
+                                           "available":  1
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  24,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "上大路(地铁站)",
+                                                      "distance":  599
+                                                  },
+                                        "bus":  {
+                                                    "name":  "锦秋路沪太路(公交站)",
+                                                    "distance":  212
+                                                },
+                                        "shop":  {
+                                                     "name":  "上海教育超市(邦德学院店)",
+                                                     "distance":  441
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "红光社区卫生服务站",
+                                                         "distance":  1140
+                                                     },
+                                        "school":  {
+                                                       "name":  "学府涵青幼儿园",
+                                                       "distance":  131
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "建发云锦湾",
+                         "lng":  121.343618,
+                         "lat":  31.393928,
+                         "address":  "建发·云锦湾",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  36,
+                                           "available":  4
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "美兰湖(地铁站)",
+                                                      "distance":  1068
+                                                  },
+                                        "bus":  {
+                                                    "name":  "美丹路罗真路(公交站)",
+                                                    "distance":  147
+                                                },
+                                        "shop":  {
+                                                     "name":  "上海市宝山区湖边超市(U天地店)",
+                                                     "distance":  153
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "美平路社区卫生服务站",
+                                                         "distance":  848
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海市宝山区美安路幼儿园",
+                                                       "distance":  795
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "上实海上菁英",
+                         "lng":  121.348826,
+                         "lat":  31.354072,
+                         "address":  "上实·海上菁英",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  13,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "潘广路(地铁站)",
+                                                      "distance":  1308
+                                                  },
+                                        "bus":  {
+                                                    "name":  "联杨路沪联路(公交站)",
+                                                    "distance":  306
+                                                },
+                                        "shop":  {
+                                                     "name":  "联华生鲜超市(宝正路店)",
+                                                     "distance":  77
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "保利社区卫生服务站",
+                                                         "distance":  1325
+                                                     }
+                                    }
+                     },
+                     {
+                         "name":  "上实海上菁英二期",
+                         "lng":  121.351052,
+                         "lat":  31.353795,
+                         "address":  "上实·海上菁英二期",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  21,
+                                           "available":  2
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "刘行(地铁站)",
+                                                      "distance":  1156
+                                                  },
+                                        "bus":  {
+                                                    "name":  "联杨路沪联路(公交站)",
+                                                    "distance":  119
+                                                },
+                                        "shop":  {
+                                                     "name":  "罗森便利店(沪联路店)",
+                                                     "distance":  114
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "保利社区卫生服务站",
+                                                         "distance":  1170
+                                                     },
+                                        "school":  {
+                                                       "name":  "保利叶都幼儿园(分园)",
+                                                       "distance":  470
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "锦绣四季",
+                         "lng":  121.401385,
+                         "lat":  31.354252,
+                         "address":  "宝山区宝荻路36号",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  39,
+                                           "available":  4
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  36,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "poi",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "康文路(地铁站)",
+                                                      "distance":  2711
+                                                  },
+                                        "bus":  {
+                                                    "name":  "顾北路潘泾路(公交站)",
+                                                    "distance":  199
+                                                },
+                                        "shop":  {
+                                                     "name":  "怡佳乐生鲜超市(罗青湾新苑店)",
+                                                     "distance":  164
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "红十字卫生站",
+                                                         "distance":  514
+                                                     }
+                                    }
+                     },
+                     {
+                         "name":  "中集金地美兰城",
+                         "lng":  121.347919,
+                         "lat":  31.399883,
+                         "address":  "中集金地美兰城",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  60,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "美兰湖(地铁站)",
+                                                      "distance":  291
+                                                  },
+                                        "bus":  {
+                                                    "name":  "美丹路沪太公路(公交站)",
+                                                    "distance":  179
+                                                },
+                                        "shop":  {
+                                                     "name":  "家森便利小超市(中集金地美兰城3期店)",
+                                                     "distance":  79
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "远景村老龄卫生室",
+                                                         "distance":  1091
+                                                     },
+                                        "school":  {
+                                                       "name":  "菁翊舞蹈",
+                                                       "distance":  133
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "荣万悦宁苑",
+                         "lng":  121.435153,
+                         "lat":  31.375057,
+                         "address":  "宝山区月城路77弄",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  27,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  52,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "poi",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "宝安公路(地铁站)",
+                                                      "distance":  733
+                                                  },
+                                        "bus":  {
+                                                    "name":  "宝杨路杨泰路(公交站)",
+                                                    "distance":  312
+                                                },
+                                        "shop":  {
+                                                     "name":  "徜得徕百货店",
+                                                     "distance":  285
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海协爱栋安中医医院(住院康复护理院)",
+                                                         "distance":  806
+                                                     },
+                                        "school":  {
+                                                       "name":  "华东师范大学第二附属中学(宝山校区)",
+                                                       "distance":  376
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "上城院子",
+                         "lng":  121.396898,
+                         "lat":  31.364882,
+                         "address":  "上城院子",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  20,
+                                           "available":  1
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  49,
+                                           "available":  1
+                                       },
+                                       {
+                                           "type":  "三居室",
+                                           "queue":  29,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "bus":  {
+                                                    "name":  "苏家浜路宝荻路(公交站)",
+                                                    "distance":  252
+                                                },
+                                        "shop":  {
+                                                     "name":  "绿橙便利店",
+                                                     "distance":  202
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "红十字卫生站",
+                                                         "distance":  1762
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海存志高级中学",
+                                                       "distance":  350
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "四季都会繁星启",
+                         "lng":  121.435392,
+                         "lat":  31.39019,
+                         "address":  "四季都会·繁星启",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  29,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  61,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "富锦路(地铁站)",
+                                                      "distance":  1045
+                                                  },
+                                        "bus":  {
+                                                    "name":  "月辉路盘古路(公交站)",
+                                                    "distance":  156
+                                                },
+                                        "shop":  {
+                                                     "name":  "喜乐购便利店",
+                                                     "distance":  62
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "紫辰苑社区卫生服务站",
+                                                         "distance":  887
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海民办华曜宝山实验学校(新校区)",
+                                                       "distance":  231
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "四季都会晓风来",
+                         "lng":  121.444054,
+                         "lat":  31.398907,
+                         "address":  "四季都会·晓风来",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  107,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "上海宝山站(地铁站)",
+                                                      "distance":  628
+                                                  },
+                                        "bus":  {
+                                                    "name":  "江杨北路湄浦路(公交站)",
+                                                    "distance":  263
+                                                },
+                                        "shop":  {
+                                                     "name":  "联华超市(四季都会晓风来店)",
+                                                     "distance":  125
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "紫辰苑社区卫生服务站",
+                                                         "distance":  753
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海大学附属宝山外国语学校",
+                                                       "distance":  312
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "玲珑悦府",
+                         "lng":  121.374458,
+                         "lat":  31.410109,
+                         "address":  "宝山区潘泾路1999弄1-74号",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  19,
+                                           "available":  2
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  19,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "poi",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "美兰湖(地铁站)",
+                                                      "distance":  2506
+                                                  },
+                                        "hospital":  {
+                                                         "name":  "长春社区卫生服务站",
+                                                         "distance":  1493
+                                                     },
+                                        "school":  {
+                                                       "name":  "美兰湖幼儿园",
+                                                       "distance":  1283
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "大华公园城市",
+                         "lng":  121.42347,
+                         "lat":  31.278949,
+                         "address":  "大华",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  26,
+                                           "available":  2
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  37,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "大华三路(地铁站)",
+                                                      "distance":  547
+                                                  },
+                                        "shop":  {
+                                                     "name":  "上海市宝山区大华食品店(大华一村店)",
+                                                     "distance":  56
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海申江医院",
+                                                         "distance":  170
+                                                     },
+                                        "school":  {
+                                                       "name":  "学而思素养(华灵路校区)",
+                                                       "distance":  210
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "大华朗香臻园",
+                         "lng":  121.401814,
+                         "lat":  31.190492,
+                         "address":  "上海市闵行区臻园",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  14,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  14,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "bus":  {
+                                                    "name":  "古羊路古北路(公交站)",
+                                                    "distance":  157
+                                                },
+                                        "shop":  {
+                                                     "name":  "玲商店",
+                                                     "distance":  187
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "振虹社区卫生服务站",
+                                                         "distance":  454
+                                                     },
+                                        "school":  {
+                                                       "name":  "爱踢客青少年足球俱乐部(古北校区)",
+                                                       "distance":  204
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "央玺",
+                         "lng":  121.421746,
+                         "lat":  31.344002,
+                         "address":  "央玺",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  83,
+                                           "available":  3
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "康文路(地铁站)",
+                                                      "distance":  993
+                                                  },
+                                        "bus":  {
+                                                    "name":  "共宝路康联路(公交站)",
+                                                    "distance":  187
+                                                },
+                                        "shop":  {
+                                                     "name":  "好客士便利店",
+                                                     "distance":  395
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "顾村镇共富社区卫生服务站",
+                                                         "distance":  423
+                                                     },
+                                        "school":  {
+                                                       "name":  "宝山区红星幼儿园(融创玉兰部)",
+                                                       "distance":  180
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "四季都会",
+                         "lng":  121.429484,
+                         "lat":  31.391901,
+                         "address":  "四季都会",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  98,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "富锦路(地铁站)",
+                                                      "distance":  460
+                                                  },
+                                        "shop":  {
+                                                     "name":  "全家便利店(杨泰路店)",
+                                                     "distance":  126
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "紫辰苑社区卫生服务站",
+                                                         "distance":  940
+                                                     },
+                                        "school":  {
+                                                       "name":  "七色花艺术幼儿园",
+                                                       "distance":  221
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "万科启宸",
+                         "lng":  121.337397,
+                         "lat":  31.436978,
+                         "address":  "万科启宸",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  18,
+                                           "available":  2
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "bus":  {
+                                                    "name":  "沪太公路曹新公路(公交站)",
+                                                    "distance":  143
+                                                },
+                                        "shop":  {
+                                                     "name":  "尚优生活超市(萧云路店)",
+                                                     "distance":  222
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "金星绿苑社区卫生服务站(暂停营业)",
+                                                         "distance":  2196
+                                                     },
+                                        "school":  {
+                                                       "name":  "宝山区枫叶幼儿园",
+                                                       "distance":  379
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "保利熙悦",
+                         "lng":  121.37214,
+                         "lat":  31.304864,
+                         "address":  "保利·熙悦",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  22,
+                                           "available":  10
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "丰翔路(地铁站)",
+                                                      "distance":  910
+                                                  },
+                                        "bus":  {
+                                                    "name":  "丰皓路大场路(公交站)",
+                                                    "distance":  139
+                                                },
+                                        "shop":  {
+                                                     "name":  "京东便利店(丰皓路店)",
+                                                     "distance":  128
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海固生堂金悦门诊部",
+                                                         "distance":  607
+                                                     },
+                                        "school":  {
+                                                       "name":  "宝山区小精灵幼儿园(分园)",
+                                                       "distance":  394
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "滨江公园壹号",
+                         "lng":  121.380877,
+                         "lat":  31.325661,
+                         "address":  "滨江公园壹号",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  55,
+                                           "available":  3
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "锦秋路(地铁站)",
+                                                      "distance":  615
+                                                  },
+                                        "bus":  {
+                                                    "name":  "塘祁路华秋路(公交站)",
+                                                    "distance":  244
+                                                },
+                                        "hospital":  {
+                                                         "name":  "上海安祐中医医院",
+                                                         "distance":  747
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海市宝山区祁华幼儿园",
+                                                       "distance":  214
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "同济路60弄",
+                         "lng":  121.492155,
+                         "lat":  31.369586,
+                         "address":  "同济路60弄",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  67,
+                                           "available":  5
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  27,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "三居室",
+                                           "queue":  9,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "四居室",
+                                           "queue":  6,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "淞滨路(地铁站)",
+                                                      "distance":  162
+                                                  },
+                                        "shop":  {
+                                                     "name":  "清美生鲜(淞兴西路店)",
+                                                     "distance":  26
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海通大中医医院",
+                                                         "distance":  653
+                                                     },
+                                        "school":  {
+                                                       "name":  "宝山区第二老年大学(吴淞校区)",
+                                                       "distance":  111
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "招商中环华府",
+                         "lng":  121.390244,
+                         "lat":  31.304464,
+                         "address":  "招商·中环华府",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  157,
+                                           "available":  1
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  67,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "丰翔路(地铁站)",
+                                                      "distance":  984
+                                                  },
+                                        "bus":  {
+                                                    "name":  "丰皓路鄂尔多斯路(公交站)",
+                                                    "distance":  184
+                                                },
+                                        "shop":  {
+                                                     "name":  "丰皓路联华超市",
+                                                     "distance":  126
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海交通大学医学院附属仁济医院宝山分院二期大楼",
+                                                         "distance":  231
+                                                     },
+                                        "school":  {
+                                                       "name":  "经纬幼儿园分园",
+                                                       "distance":  176
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "金地天地云墅",
+                         "lng":  121.391272,
+                         "lat":  31.363175,
+                         "address":  "金地天地云墅",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  29,
+                                           "available":  3
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  9,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "顾村公园(地铁站)",
+                                                      "distance":  2700
+                                                  },
+                                        "bus":  {
+                                                    "name":  "苏家浜路电台路(公交站)",
+                                                    "distance":  212
+                                                },
+                                        "shop":  {
+                                                     "name":  "大瑶便利店",
+                                                     "distance":  131
+                                                 },
+                                        "school":  {
+                                                       "name":  "上海市宝山区青秀城幼儿园",
+                                                       "distance":  189
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "云麓之城",
+                         "lng":  121.339997,
+                         "lat":  31.427579,
+                         "address":  "云麓之城",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  11,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "bus":  {
+                                                    "name":  "罗太路石太路(公交站)",
+                                                    "distance":  112
+                                                },
+                                        "school":  {
+                                                       "name":  "急先蜂篮球学院(罗店校区)",
+                                                       "distance":  303
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "雍和府",
+                         "lng":  121.339725,
+                         "lat":  31.481458,
+                         "address":  "雍和府",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  5,
+                                           "available":  2
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "bus":  {
+                                                    "name":  "潘泾路陈川路(公交站)",
+                                                    "distance":  222
+                                                },
+                                        "shop":  {
+                                                     "name":  "苏宁便利店(陈镇路店)",
+                                                     "distance":  165
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "罗泾社区卫生服务中心",
+                                                         "distance":  306
+                                                     },
+                                        "school":  {
+                                                       "name":  "罗泾镇中等成人文化技术学校",
+                                                       "distance":  438
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "招商主城",
+                         "lng":  121.339677,
+                         "lat":  31.437988,
+                         "address":  "招商主城",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  47,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "bus":  {
+                                                    "name":  "罗北路萧云路(公交站)",
+                                                    "distance":  313
+                                                },
+                                        "hospital":  {
+                                                         "name":  "金星绿苑社区卫生服务站(暂停营业)",
+                                                         "distance":  2131
+                                                     },
+                                        "school":  {
+                                                       "name":  "宝山区枫叶幼儿园",
+                                                       "distance":  299
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "中怡雅苑",
+                         "lng":  121.374488,
+                         "lat":  31.352473,
+                         "address":  "中怡雅苑",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  60,
+                                           "available":  3
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  60,
+                                           "available":  1
+                                       },
+                                       {
+                                           "type":  "三居室",
+                                           "queue":  50,
+                                           "available":  2
+                                       },
+                                       {
+                                           "type":  "四居室",
+                                           "queue":  17,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "顾村公园(地铁站)",
+                                                      "distance":  888
+                                                  },
+                                        "shop":  {
+                                                     "name":  "如海生活超市(菊泉菜场店)",
+                                                     "distance":  146
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "顾村镇菊泉新城社区卫生服务中心",
+                                                         "distance":  219
+                                                     },
+                                        "school":  {
+                                                       "name":  "乐之中学",
+                                                       "distance":  125
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "马泾桥一至四村",
+                         "lng":  121.414878,
+                         "lat":  31.418196,
+                         "address":  "马泾桥",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  11,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  6,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "江杨北路(地铁站)",
+                                                      "distance":  2634
+                                                  },
+                                        "bus":  {
+                                                    "name":  "月泉路申浦路(公交站)",
+                                                    "distance":  394
+                                                },
+                                        "shop":  {
+                                                     "name":  "玉山区月仙杂货店",
+                                                     "distance":  30
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "马泾桥社区卫生服务站",
+                                                         "distance":  102
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海震旦学院(北校区)",
+                                                       "distance":  152
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "七牧小区",
+                         "lng":  121.401554,
+                         "lat":  31.341191,
+                         "address":  "宝山区联牧路1弄44支弄1-13号",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  40,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  13,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "poi",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "康文路(地铁站)",
+                                                      "distance":  1811
+                                                  },
+                                        "bus":  {
+                                                    "name":  "顾太路联牧路(公交站)",
+                                                    "distance":  107
+                                                },
+                                        "shop":  {
+                                                     "name":  "无人便利店(成人用品)",
+                                                     "distance":  83
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "红十字卫生站",
+                                                         "distance":  1055
+                                                     },
+                                        "school":  {
+                                                       "name":  "喜羊羊幼儿园(联牧路)",
+                                                       "distance":  370
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "华灵路510弄",
+                         "lng":  121.421926,
+                         "lat":  31.273708,
+                         "address":  "华灵路510弄",
+                         "types":  [
+                                       {
+                                           "type":  "户型一",
+                                           "queue":  56,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "大华三路(地铁站)",
+                                                      "distance":  104
+                                                  },
+                                        "bus":  {
+                                                    "name":  "华灵路大华三路(公交站)",
+                                                    "distance":  108
+                                                },
+                                        "shop":  {
+                                                     "name":  "华家便利店(华灵路店)",
+                                                     "distance":  138
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "大华一村社区卫生服务站",
+                                                         "distance":  570
+                                                     },
+                                        "school":  {
+                                                       "name":  "大华第一幼儿园(华灵路411弄小区北)",
+                                                       "distance":  156
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "盛桥一、三村",
+                         "lng":  121.518529,
+                         "lat":  31.280556,
+                         "address":  "上海市杨浦区三村",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  17,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  5,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "抚顺路(地铁站)",
+                                                      "distance":  432
+                                                  },
+                                        "bus":  {
+                                                    "name":  "延吉西路江浦路(公交站)",
+                                                    "distance":  142
+                                                },
+                                        "shop":  {
+                                                     "name":  "控江路街道慈善超市",
+                                                     "distance":  112
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "控江社区卫生服务中心",
+                                                         "distance":  234
+                                                     },
+                                        "school":  {
+                                                       "name":  "长岭路幼儿园",
+                                                       "distance":  126
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "绿地香颂名邸北区",
+                         "lng":  121.451025,
+                         "lat":  31.366739,
+                         "address":  "绿地香颂名邸北区(东门)",
+                         "types":  [
+                                       {
+                                           "type":  "二室户",
+                                           "queue":  48,
+                                           "available":  2
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "宝安公路(地铁站)",
+                                                      "distance":  1937
+                                                  },
+                                        "bus":  {
+                                                    "name":  "水产路松兰路(公交站)",
+                                                    "distance":  230
+                                                },
+                                        "shop":  {
+                                                     "name":  "时代联华(松兰路店)",
+                                                     "distance":  125
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "杨行镇社区卫生服务中心",
+                                                         "distance":  834
+                                                     },
+                                        "school":  {
+                                                       "name":  "心心学堂杨行校区",
+                                                       "distance":  122
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "绿地香颂名邸南区",
+                         "lng":  121.45008,
+                         "lat":  31.36495,
+                         "address":  "绿地海域笙晖",
+                         "types":  [
+                                       {
+                                           "type":  "一室户",
+                                           "queue":  34,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二室户",
+                                           "queue":  50,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "共富新村(地铁站)",
+                                                      "distance":  1877
+                                                  },
+                                        "bus":  {
+                                                    "name":  "杨泰路莲花山路(公交站)",
+                                                    "distance":  191
+                                                },
+                                        "shop":  {
+                                                     "name":  "联华超市(志梅店)",
+                                                     "distance":  72
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "杨行镇社区卫生服务中心",
+                                                         "distance":  919
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海市宝山区杨泰实验小学(东校区)",
+                                                       "distance":  300
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "信达蓝庭",
+                         "lng":  121.331504,
+                         "lat":  31.484536,
+                         "address":  "信达蓝庭",
+                         "types":  [
+                                       {
+                                           "type":  "一室户",
+                                           "queue":  59,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二室户",
+                                           "queue":  35,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "三室户",
+                                           "queue":  10,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "hospital":  {
+                                                         "name":  "宝悦社区卫生服务站",
+                                                         "distance":  536
+                                                     },
+                                        "school":  {
+                                                       "name":  "罗泾镇中心幼儿园",
+                                                       "distance":  211
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "招商花园城",
+                         "lng":  121.657745,
+                         "lat":  31.263928,
+                         "address":  "上海市浦东新区招商花园城(1号门)",
+                         "types":  [
+                                       {
+                                           "type":  "二室户",
+                                           "queue":  69,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "顾唐路(地铁站)",
+                                                      "distance":  268
+                                                  },
+                                        "bus":  {
+                                                    "name":  "顾塘路金海路(公交站)",
+                                                    "distance":  140
+                                                },
+                                        "shop":  {
+                                                     "name":  "尚优选(招商花园城店)",
+                                                     "distance":  64
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海第二工业大学卫生所",
+                                                         "distance":  800
+                                                     },
+                                        "school":  {
+                                                       "name":  "新航道雅思托福·留学·国际课程(曹路校区)",
+                                                       "distance":  154
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "中国铁建青秀城东区",
+                         "lng":  121.397961,
+                         "lat":  31.361379,
+                         "address":  "中国铁建青秀城东区",
+                         "types":  [
+                                       {
+                                           "type":  "二室户",
+                                           "queue":  49,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "bus":  {
+                                                    "name":  "宝荻路苏家浜路(公交站)",
+                                                    "distance":  181
+                                                },
+                                        "shop":  {
+                                                     "name":  "咪咾蔬生鲜蔬菜店(宝荻路店)",
+                                                     "distance":  141
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "红十字卫生站",
+                                                         "distance":  1366
+                                                     }
+                                    }
+                     },
+                     {
+                         "name":  "中国铁建青秀城西区",
+                         "lng":  121.473879,
+                         "lat":  31.251039,
+                         "address":  "上海市静安区中国铁建(会文路店)",
+                         "types":  [
+                                       {
+                                           "type":  "一室户",
+                                           "queue":  49,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "三室户",
+                                           "queue":  22,
+                                           "available":  2
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "宝山路(地铁站)",
+                                                      "distance":  236
+                                                  },
+                                        "bus":  {
+                                                    "name":  "虬江路公兴路(公交站)",
+                                                    "distance":  133
+                                                },
+                                        "shop":  {
+                                                     "name":  "全家便利店(虬江路二店静安博邻旁去)",
+                                                     "distance":  72
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "同济大学附属第十人民医院(虬江路院区)",
+                                                         "distance":  192
+                                                     },
+                                        "school":  {
+                                                       "name":  "金鹭幼儿园分园",
+                                                       "distance":  248
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "中铁北宸名庭",
+                         "lng":  121.438342,
+                         "lat":  31.390293,
+                         "address":  "宝山区月辉路168弄",
+                         "types":  [
+                                       {
+                                           "type":  "一室户",
+                                           "queue":  83,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "三室户",
+                                           "queue":  69,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "poi",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "富锦路(地铁站)",
+                                                      "distance":  1318
+                                                  },
+                                        "bus":  {
+                                                    "name":  "月辉路盘古路(公交站)",
+                                                    "distance":  186
+                                                },
+                                        "shop":  {
+                                                     "name":  "LAWSON罗森(中铁北宸名庭店)",
+                                                     "distance":  70
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "紫辰苑社区卫生服务站",
+                                                         "distance":  896
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海贝量无人机培训学校",
+                                                       "distance":  86
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "美诗邸",
+                         "lng":  121.383892,
+                         "lat":  31.307359,
+                         "address":  "美诗邸",
+                         "types":  [
+                                       {
+                                           "type":  "一室户",
+                                           "queue":  40,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二室户",
+                                           "queue":  67,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "丰翔路(地铁站)",
+                                                      "distance":  302
+                                                  },
+                                        "bus":  {
+                                                    "name":  "丰皓路贺兰山路(公交站)",
+                                                    "distance":  240
+                                                },
+                                        "shop":  {
+                                                     "name":  "鲜而惠生鲜",
+                                                     "distance":  236
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海交通大学医学院附属仁济医院宝山分院二期大楼",
+                                                         "distance":  790
+                                                     },
+                                        "school":  {
+                                                       "name":  "南大实验幼儿园",
+                                                       "distance":  179
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "融创玉兰公馆",
+                         "lng":  121.418427,
+                         "lat":  31.343107,
+                         "address":  "融创玉兰公馆",
+                         "types":  [
+                                       {
+                                           "type":  "二室户",
+                                           "queue":  60,
+                                           "available":  2
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "康文路(地铁站)",
+                                                      "distance":  871
+                                                  },
+                                        "bus":  {
+                                                    "name":  "共宝路康联路(公交站)",
+                                                    "distance":  169
+                                                },
+                                        "shop":  {
+                                                     "name":  "好客士便利店",
+                                                     "distance":  496
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "顾村镇共富社区卫生服务站",
+                                                         "distance":  745
+                                                     },
+                                        "school":  {
+                                                       "name":  "宝山区红星幼儿园(融创玉兰部)",
+                                                       "distance":  217
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "泰禾红御",
+                         "lng":  121.47004,
+                         "lat":  31.325402,
+                         "address":  "泰禾红御(南门)",
+                         "types":  [
+                                       {
+                                           "type":  "二室户",
+                                           "queue":  85,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "三室户",
+                                           "queue":  39,
+                                           "available":  0
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "殷高西路(地铁站)",
+                                                      "distance":  1531
+                                                  },
+                                        "bus":  {
+                                                    "name":  "恒高路江杨南路(公交站)",
+                                                    "distance":  42
+                                                },
+                                        "shop":  {
+                                                     "name":  "明康汇生鲜菜市(上海泰禾红御店)",
+                                                     "distance":  37
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "高境社区卫生服务中心(共康东路)-预防接种门诊",
+                                                         "distance":  712
+                                                     },
+                                        "school":  {
+                                                       "name":  "想象力智能学业规划中心宝山校区",
+                                                       "distance":  230
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "中冶锦园",
+                         "lng":  121.409872,
+                         "lat":  31.428911,
+                         "address":  "中冶·锦园",
+                         "types":  [
+                                       {
+                                           "type":  "一室户",
+                                           "queue":  27,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "二室户",
+                                           "queue":  6,
+                                           "available":  2
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "bus":  {
+                                                    "name":  "塔虹路月盛路(公交站)",
+                                                    "distance":  151
+                                                },
+                                        "shop":  {
+                                                     "name":  "京东便利店(中冶·锦园店)",
+                                                     "distance":  98
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "沈巷社区卫生服务站",
+                                                         "distance":  725
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海市小红帽幼儿园月宁分园",
+                                                       "distance":  314
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "上坤乐城",
+                         "lng":  121.407027,
+                         "lat":  31.361222,
+                         "address":  "上坤乐城",
+                         "types":  [
+                                       {
+                                           "type":  "三居室",
+                                           "queue":  5,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "宝安公路(地铁站)",
+                                                      "distance":  2452
+                                                  },
+                                        "shop":  {
+                                                     "name":  "京东便利店(上坤乐城店)",
+                                                     "distance":  43
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "顾村镇社区卫生服务中心",
+                                                         "distance":  1000
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海市宝山区顾村科技园学校",
+                                                       "distance":  236
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "同瓴佳苑",
+                         "lng":  121.390192,
+                         "lat":  31.307338,
+                         "address":  "同瓴佳苑",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  52,
+                                           "available":  2
+                                       },
+                                       {
+                                           "type":  "三居室",
+                                           "queue":  25,
+                                           "available":  1
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "metro":  {
+                                                      "name":  "丰翔路(地铁站)",
+                                                      "distance":  891
+                                                  },
+                                        "bus":  {
+                                                    "name":  "环镇北路文海路(公交站)",
+                                                    "distance":  226
+                                                },
+                                        "shop":  {
+                                                     "name":  "捷强连锁(环镇北路店)",
+                                                     "distance":  0
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "上海交通大学医学院附属仁济医院宝山分院",
+                                                         "distance":  211
+                                                     },
+                                        "school":  {
+                                                       "name":  "上大附中",
+                                                       "distance":  292
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "新城昱翠湾",
+                         "lng":  121.412118,
+                         "lat":  31.428074,
+                         "address":  "昱翠湾",
+                         "types":  [
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  30,
+                                           "available":  0
+                                       },
+                                       {
+                                           "type":  "三居室",
+                                           "queue":  5,
+                                           "available":  3
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "bus":  {
+                                                    "name":  "月宁路月富路(公交站)",
+                                                    "distance":  117
+                                                },
+                                        "shop":  {
+                                                     "name":  "LAWSON罗森(中冶·锦园店)",
+                                                     "distance":  110
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "沈巷社区卫生服务站",
+                                                         "distance":  620
+                                                     },
+                                        "school":  {
+                                                       "name":  "上海市小红帽幼儿园月宁分园",
+                                                       "distance":  99
+                                                   }
+                                    }
+                     },
+                     {
+                         "name":  "旭辉澜悦湾",
+                         "lng":  121.349338,
+                         "lat":  31.466366,
+                         "address":  "旭辉澜悦湾",
+                         "types":  [
+                                       {
+                                           "type":  "一居室",
+                                           "queue":  39,
+                                           "available":  2
+                                       },
+                                       {
+                                           "type":  "二居室",
+                                           "queue":  5,
+                                           "available":  4
+                                       },
+                                       {
+                                           "type":  "三居室",
+                                           "queue":  2,
+                                           "available":  3
+                                       }
+                                   ],
+                         "source":  "geocode",
+                         "nearby":  {
+                                        "shop":  {
+                                                     "name":  "名烟名酒平价超市(旭辉澜悦湾店)",
+                                                     "distance":  116
+                                                 },
+                                        "hospital":  {
+                                                         "name":  "罗泾社区卫生服务中心",
+                                                         "distance":  2116
+                                                     },
+                                        "school":  {
+                                                       "name":  "青檬艺术培训中心(北郊校区)",
+                                                       "distance":  204
+                                                   }
+                                    }
+                     }
+                 ],
+    "nearbyGenerated":  "2026-12-09 17:13"
+}

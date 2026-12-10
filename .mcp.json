@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "codemate-knowledge": {
+      "command": "D:\\CodeAgent\\CodeAgent.exe",
+      "args": [
+        "C:\\Users\\x30088790\\.codemate\\knowledge-mcp\\server.js"
+      ],
+      "env": {
+        "ELECTRON_RUN_AS_NODE": "1",
+        "KNOWLEDGE_PROJECT_PATH": "d:\\study\\a"
+      }
+    }
+  }
+}

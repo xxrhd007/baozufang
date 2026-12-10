@@ -1,0 +1,166 @@
+{
+ "lines": [
+  {
+   "line": "1",
+   "name": "1号线",
+   "color": "#E4002B",
+   "from": "莘庄",
+   "to": "富锦路",
+   "station_count": 28,
+   "net": ""
+  },
+  {
+   "line": "10",
+   "name": "10号线",
+   "color": "#C1A7E2",
+   "from": "基隆路",
+   "to": "航中路",
+   "station_count": 34,
+   "net": ""
+  },
+  {
+   "line": "11",
+   "name": "11号线",
+   "color": "#76232F",
+   "from": "迪士尼",
+   "to": "花桥",
+   "station_count": 37,
+   "net": ""
+  },
+  {
+   "line": "12",
+   "name": "12号线",
+   "color": "#007B5F",
+   "from": "七莘路",
+   "to": "金海路",
+   "station_count": 32,
+   "net": ""
+  },
+  {
+   "line": "13",
+   "name": "13号线",
+   "color": "#EF95CF",
+   "from": "张江路",
+   "to": "金运路",
+   "station_count": 31,
+   "net": ""
+  },
+  {
+   "line": "14",
+   "name": "14号线",
+   "color": "#827a04",
+   "from": "桂桥路",
+   "to": "封浜",
+   "station_count": 29,
+   "net": ""
+  },
+  {
+   "line": "15",
+   "name": "15号线",
+   "color": "#BBA786",
+   "from": "紫竹高新区",
+   "to": "顾村公园",
+   "station_count": 30,
+   "net": ""
+  },
+  {
+   "line": "16",
+   "name": "16号线",
+   "color": "#2CD5C4",
+   "from": "龙阳路",
+   "to": "滴水湖",
+   "station_count": 13,
+   "net": ""
+  },
+  {
+   "line": "17",
+   "name": "17号线",
+   "color": "#C09C83",
+   "from": "虹桥火车站",
+   "to": "西岑",
+   "station_count": 14,
+   "net": ""
+  },
+  {
+   "line": "18",
+   "name": "18号线",
+   "color": "#d6a461",
+   "from": "航头",
+   "to": "康文路",
+   "station_count": 29,
+   "net": ""
+  },
+  {
+   "line": "2",
+   "name": "2号线",
+   "color": "#97D700",
+   "from": "蟠祥路·国家会计学院",
+   "to": "浦东1号2号航站楼",
+   "station_count": 31,
+   "net": ""
+  },
+  {
+   "line": "3",
+   "name": "3号线",
+   "color": "#FFD100",
+   "from": "上海南站",
+   "to": "江杨北路",
+   "station_count": 29,
+   "net": ""
+  },
+  {
+   "line": "4",
+   "name": "4号线",
+   "color": "#5F259F",
+   "from": "宜山路",
+   "to": "宜山路",
+   "station_count": 27,
+   "net": ""
+  },
+  {
+   "line": "5",
+   "name": "5号线",
+   "color": "#AC4FC6",
+   "from": "奉贤新城",
+   "to": "莘庄",
+   "station_count": 15,
+   "net": ""
+  },
+  {
+   "line": "6",
+   "name": "6号线",
+   "color": "#D9017A",
+   "from": "港城路",
+   "to": "东方体育中心",
+   "station_count": 28,
+   "net": ""
+  },
+  {
+   "line": "7",
+   "name": "7号线",
+   "color": "#FF6900",
+   "from": "美兰湖",
+   "to": "花木路",
+   "station_count": 33,
+   "net": ""
+  },
+  {
+   "line": "8",
+   "name": "8号线",
+   "color": "#009FDF",
+   "from": "沈杜公路",
+   "to": "市光路",
+   "station_count": 30,
+   "net": ""
+  },
+  {
+   "line": "9",
+   "name": "9号线",
+   "color": "#71C5E8",
+   "from": "曹路",
+   "to": "上海松江站",
+   "station_count": 34,
+   "net": ""
+  }
+ ]
+}
